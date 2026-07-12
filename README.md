@@ -192,3 +192,4 @@ This environment offers a complete setup for developing and testing the `Embedde
 <a href="https://github.com/RocketChat/EmbeddedChat/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=RocketChat/EmbeddedChat" />
 </a>
+
